@@ -10,7 +10,7 @@ function applySpecialItemDiscount(items, totalPrice) {
     for (let i = 0; i < items.length; i++) {
         const orderItem = items[i];
 
-        if ((orderItem.name === "orange" || orderItem.name === "pink" || orderItem.name === " green") && orderItem.quantity >= 2) {
+        if ((orderItem.name === "orange" || orderItem.name === "pink" || orderItem.name === "green") && orderItem.quantity >= 2) {
             hasSpecialItem = true;
         }
     }
